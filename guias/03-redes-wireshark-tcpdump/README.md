@@ -2,6 +2,8 @@
 
 > 🚧 **Estado: planificada.** Esta carpeta es la guía de trabajo; los resultados y el informe se agregarán cuando el laboratorio esté hecho.
 
+[Ruta de aprendizaje](../../ROADMAP.md) · [Todas las guías](../README.md)
+
 | Nivel | Requisitos previos |
 |---|---|
 | 🟢 Básico | Prácticas 1 y 2 |
@@ -10,7 +12,7 @@
 
 Entender cómo viajan los datos (ARP, ICMP, DNS, TCP) capturando y leyendo tráfico real del laboratorio.
 
-La [práctica 13](../13-apache-ssl-wireshark) ya usa Wireshark para comparar HTTP y HTTPS. Esta práctica es la base: cubre los protocolos y los filtros desde cero.
+La [práctica 13](../../13-apache-ssl-wireshark) ya usa Wireshark para comparar HTTP y HTTPS. Esta práctica es la base: cubre los protocolos y los filtros desde cero.
 
 ## 🧰 Herramientas
 

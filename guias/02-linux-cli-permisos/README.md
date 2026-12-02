@@ -2,6 +2,8 @@
 
 > 🚧 **Estado: planificada.** Esta carpeta es la guía de trabajo; los resultados y el informe se agregarán cuando el laboratorio esté hecho.
 
+[Ruta de aprendizaje](../../ROADMAP.md) · [Todas las guías](../README.md)
+
 | Nivel | Requisitos previos |
 |---|---|
 | 🟢 Básico | Práctica 1 |
@@ -10,7 +12,7 @@
 
 Dominar la terminal de Linux y el modelo de usuarios, grupos y permisos, base para entender el hardening y la escalada de privilegios.
 
-Los permisos y la gestión de archivos aparecen de forma implícita en las prácticas [12](../12-apache-vhost) y [13](../13-apache-ssl-wireshark) (directorios, propietarios, `sudo`). Aquí se estudian de forma ordenada.
+Los permisos y la gestión de archivos aparecen de forma implícita en las prácticas [12](../../12-apache-vhost) y [13](../../13-apache-ssl-wireshark) (directorios, propietarios, `sudo`). Aquí se estudian de forma ordenada.
 
 ## 🧰 Herramientas
 

@@ -1,42 +1,42 @@
 # Saúl Cabezas Guevara | Cybersecurity portfolio
 
-**Junior SOC / Blue Team focus · Log analysis · Networking · Windows and Linux**
+**Junior SOC / Blue Team · Detection and triage · Networking · Windows and Linux**
 
-[Español](README.md) · [Learning roadmap (Spanish)](ROADMAP.md) · [GitHub](https://github.com/SacznMvp) · [YouTube](https://www.youtube.com/@SACZNCybersecurity)
+[Español](README.md) · [Learning roadmap (Spanish)](ROADMAP.md) · [GitHub](https://github.com/SacznMvp) · [YouTube · SACZN Cybersecurity](https://www.youtube.com/@SACZNCybersecurity)
 
-I am a cybersecurity student focused on SOC and Blue Team work. Through **SACZN Cybersecurity**, I share detection, network analysis and identity labs with documented results and evidence.
+I am a cybersecurity student. At **SACZN Cybersecurity**, I document the tests I run in my lab, the evidence I collect, and the checks still to be done.
 
-**Portfolio:** nine case reports (eight labs and one follow-up case), one lab setup guide, and ten planned labs.
+**9 case reports** · **1 lab setup guide**
 
 ## Featured SOC cases
 
-| Case | What to review |
-|---|---|
-| [16 · Wazuh SOC investigation](16-siem-wazuh/README.md) | Linux sudo event, alert 5402 and index verification. The Windows agent is pending. |
-| [14 · Active Directory](14-active-directory/README.md) | Domain, DNS and verified sessions, with links to proposed auditing and GPO work. |
-| [13 · TLS and Wireshark](13-apache-ssl-wireshark/README.md) | HTTP and HTTPS captures and their implications for network visibility. |
-| [17 · Linux permissions and privileges](17-linux-privesc/README.md) | UID and EUID evidence and a pending review of defensive controls. |
-| [SSH persistence on Linux](casos/ssh-persistencia-linux/README.en.md) | Fresh root SSH session using a key. Log correlation and revocation verification are pending. |
-| [09 · MS17-010 assessment on Windows](09-windows-ms17-010/README.en.md) | SYSTEM execution evidence and review of insecure settings on a legacy server. |
+| Case | Evidence to review | Report |
+|---|---|---|
+| [16 · Wazuh investigation](16-siem-wazuh/README.md) | Alert 5402 was matched to the Linux source log and the indexed event. | [PDF](16-siem-wazuh/informe-practica16.pdf) |
+| [13 · TLS and Wireshark](13-apache-ssl-wireshark/README.md) | Comparable HTTP and HTTPS captures show what traffic remains visible with TLS. | [PDF](13-apache-ssl-wireshark/informe-practica13.pdf) |
+| [SSH persistence on Linux](casos/ssh-persistencia-linux/README.en.md) | A fresh key-based session confirmed UID 0. Revocation verification is pending. | [PDF](casos/ssh-persistencia-linux/informe-persistencia-ssh-linux.pdf) |
 
-## Additional reports
+## More reports
 
-- [11 · Web security with OWASP Juice Shop](11-owasp-juice-shop/README.md).
-- [10 · Android static analysis](10-android-reversing/README.md).
-- [12 · Apache operations and recovery](12-apache-vhost/README.md). The deployment is documented and tools are available. Recovery in the VM remains pending.
+| Case | Evidence to review | Report |
+|---|---|---|
+| [14 · Active Directory](14-active-directory/README.md) | Domain, DNS and logons verified. GPO validation is pending. | [PDF](14-active-directory/informe-practica14.pdf) |
+| [17 · Linux permissions and privileges](17-linux-privesc/README.md) | UID and EUID evidence distinguishes real identity from effective privileges. | [PDF](17-linux-privesc/informe-escalada-linux.pdf) |
+| [09 · MS17-010 on Windows](09-windows-ms17-010/README.en.md) | Execution as SYSTEM was verified on a legacy server. | [PDF](09-windows-ms17-010/informe-windows-ms17-010.pdf) |
+| [12 · Apache operations](12-apache-vhost/README.md) | The deployment is documented. Recovery in a VM is pending. | [PDF](12-apache-vhost/informe-practica12.pdf) |
+| [11 · OWASP Juice Shop web security](11-owasp-juice-shop/README.md) | Web security findings documented with lab evidence. | [PDF](11-owasp-juice-shop/informe-practica11.pdf) |
+| [10 · Android static analysis](10-android-reversing/README.md) | Review of the APK, its resources and the login activity code. | [PDF](10-android-reversing/informe-practica10.pdf) |
+
+PDF reports are in Spanish.
 
 ## Python tools
 
-- [Apache log analyzer](tools/apache-log-analyzer/README.md): offline Python CLI, synthetic sample, JSON/CSV reports and automated tests. Indicators support triage, not automatic attribution or attack confirmation.
-- [Apache backup helper](tools/apache-backup/README.md): archive plus file hashes; actual VM recovery remains untested.
+- [Apache log analyzer](tools/apache-log-analyzer/README.md). Summarizes logs offline and exports JSON or CSV. Includes sample data and automated tests.
+- [Apache configuration and content backup](tools/apache-backup/README.md). Creates an archive with an inventory and file hashes. VM recovery validation is pending.
 
-## Pending work
+## Lab setup and learning roadmap
 
-- [Active Directory GPOs](14-active-directory/GPO-VALIDACION.md) and [Apache hardening](12-apache-vhost/VALIDACION.md): validation plans for the lab VMs.
-- [Learning roadmap](ROADMAP.md): full list of planned labs.
+- [01 · VirtualBox and Kali](01-laboratorio-virtual/README.md). Lab setup and snapshot recovery test.
+- [Learning roadmap (Spanish)](ROADMAP.md). Status of all 19 numbered labs and the defensive checks still to be done.
 
-## Supporting material
-
-- [01 — VirtualBox and Kali setup](01-laboratorio-virtual/README.md). Base configuration and snapshot recovery. Guest network verification is pending.
-
-License: [MIT](LICENSE).
+All documented tests took place in lab environments. Content is licensed under [MIT](LICENSE).

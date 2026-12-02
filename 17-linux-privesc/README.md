@@ -89,4 +89,4 @@ Las siguientes comprobaciones son **propuestas de detección y remediación**, n
 
 ## Fundamentos aplicados
 
-La [guía de terminal y permisos](../02-linux-cli-permisos/README.md) queda como material de apoyo. Para cerrar la parte defensiva, registrar propietario, grupo y permisos antes y después de la corrección, comparar con la configuración aprobada y verificar que una cuenta de prueba no tiene permiso de escritura sobre los archivos protegidos.
+La [guía de terminal y permisos](../guias/02-linux-cli-permisos/README.md) queda como material de apoyo. Para cerrar la parte defensiva, registrar propietario, grupo y permisos antes y después de la corrección, comparar con la configuración aprobada y verificar que una cuenta de prueba no tiene permiso de escritura sobre los archivos protegidos.

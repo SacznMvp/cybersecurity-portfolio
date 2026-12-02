@@ -2,6 +2,8 @@
 
 > 🚧 **Estado: planificada.** Esta carpeta es la guía de trabajo; los resultados y el informe se agregarán cuando el laboratorio esté hecho.
 
+[Ruta de aprendizaje](../../ROADMAP.md) · [Todas las guías](../README.md)
+
 | Nivel | Requisitos previos |
 |---|---|
 | 🟡 Intermedio | Prácticas 1 a 3 |
@@ -10,7 +12,7 @@
 
 Descubrir equipos, puertos y servicios de una red de laboratorio propia y documentar su superficie de exposición.
 
-Nmap ya se usó dentro de la [práctica 11](../11-owasp-juice-shop) contra Juice Shop. Aquí se estudia de forma completa sobre una red interna.
+Nmap ya se usó dentro de la [práctica 11](../../11-owasp-juice-shop) contra Juice Shop. Aquí se estudia de forma completa sobre una red interna.
 
 ## 🧰 Herramientas
 

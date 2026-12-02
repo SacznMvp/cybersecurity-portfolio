@@ -51,4 +51,4 @@ Las imágenes son extracciones de las páginas indicadas en su nombre, sin recre
 
 ## Alcance e inventario
 
-La [guía de reconocimiento con Nmap](../04-nmap-reconocimiento/README.md) queda como material de apoyo. Usar el inventario documentado en el informe para explicar qué servicio entró en el alcance y qué se pudo comprobar en la aplicación de laboratorio.
+La [guía de reconocimiento con Nmap](../guias/04-nmap-reconocimiento/README.md) queda como material de apoyo. Usar el inventario documentado en el informe para explicar qué servicio entró en el alcance y qué se pudo comprobar en la aplicación de laboratorio.

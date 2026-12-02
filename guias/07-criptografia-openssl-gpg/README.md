@@ -2,6 +2,8 @@
 
 > 🚧 **Estado: planificada.** Esta carpeta es la guía de trabajo; los resultados y el informe se agregarán cuando el laboratorio esté hecho.
 
+[Ruta de aprendizaje](../../ROADMAP.md) · [Todas las guías](../README.md)
+
 | Nivel | Requisitos previos |
 |---|---|
 | 🟡 Intermedio | Prácticas 2 y 3 |
@@ -10,7 +12,7 @@
 
 Entender hashing, cifrado simétrico, claves públicas y firmas digitales aplicándolos con herramientas reales.
 
-La [práctica 13](../13-apache-ssl-wireshark) ya genera un certificado autofirmado con OpenSSL. Esta práctica explica las bases que hay detrás.
+La [práctica 13](../../13-apache-ssl-wireshark) ya genera un certificado autofirmado con OpenSSL. Esta práctica explica las bases que hay detrás.
 
 ## 🧰 Herramientas
 

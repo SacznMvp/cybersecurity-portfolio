@@ -2,6 +2,8 @@
 
 > 🚧 **Estado: planificada.** Esta carpeta es la guía de trabajo; los resultados y el informe se agregarán cuando el laboratorio esté hecho.
 
+[Ruta de aprendizaje](../../ROADMAP.md) · [Todas las guías](../README.md)
+
 | Nivel | Requisitos previos |
 |---|---|
 | 🟡 Intermedio | Prácticas 2 a 4 |

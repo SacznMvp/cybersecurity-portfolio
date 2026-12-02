@@ -45,4 +45,4 @@ Las imágenes son extracciones de las páginas indicadas en su nombre, sin recre
 
 ## Fundamentos aplicados
 
-La [guía de captura con Wireshark y tcpdump](../03-redes-wireshark-tcpdump/README.md) y la [guía de OpenSSL y GPG](../07-criptografia-openssl-gpg/README.md) quedan como material de apoyo. Para este caso, la evidencia principal es la comparación de tráfico y el certificado que usó el servidor. La prueba adicional es revisar los metadatos visibles de TLS y registrar los límites de lo observado.
+La [guía de captura con Wireshark y tcpdump](../guias/03-redes-wireshark-tcpdump/README.md) y la [guía de OpenSSL y GPG](../guias/07-criptografia-openssl-gpg/README.md) quedan como material de apoyo. Para este caso, la evidencia principal es la comparación de tráfico y el certificado que usó el servidor. La prueba adicional es revisar los metadatos visibles de TLS y registrar los límites de lo observado.
