@@ -6,7 +6,7 @@
 
 I am a cybersecurity student focused on SOC and Blue Team work. Through **SACZN Cybersecurity**, I share detection, network analysis and identity labs with documented results and evidence.
 
-**Portfolio:** seven case reports, one lab setup guide, and eleven planned labs.
+**Portfolio:** nine case reports (eight labs and one follow-up case), one lab setup guide, and ten planned labs.
 
 ## Featured SOC cases
 
@@ -16,6 +16,8 @@ I am a cybersecurity student focused on SOC and Blue Team work. Through **SACZN 
 | [14 · Active Directory](14-active-directory/README.md) | Domain, DNS and verified sessions, with links to proposed auditing and GPO work. |
 | [13 · TLS and Wireshark](13-apache-ssl-wireshark/README.md) | HTTP and HTTPS captures and their implications for network visibility. |
 | [17 · Linux permissions and privileges](17-linux-privesc/README.md) | UID and EUID evidence and a pending review of defensive controls. |
+| [SSH persistence on Linux](casos/ssh-persistencia-linux/README.en.md) | Fresh root SSH session using a key. Log correlation and revocation verification are pending. |
+| [09 · MS17-010 assessment on Windows](09-windows-ms17-010/README.en.md) | SYSTEM execution evidence and review of insecure settings on a legacy server. |
 
 ## Additional reports
 

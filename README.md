@@ -6,7 +6,7 @@
 
 Soy estudiante de ciberseguridad con enfoque en SOC / Blue Team. En **SACZN Cybersecurity** comparto laboratorios de detección, análisis de tráfico e identidades. Cada caso incluye resultados y las evidencias disponibles.
 
-**Portafolio:** 7 casos con informe · 1 guía de entorno · 11 prácticas planificadas.
+**Portafolio:** 9 casos con informe (8 prácticas y 1 caso complementario) · 1 guía de entorno · 10 prácticas planificadas.
 
 ## Casos destacados para SOC
 
@@ -16,6 +16,8 @@ Soy estudiante de ciberseguridad con enfoque en SOC / Blue Team. En **SACZN Cybe
 | [14 · Active Directory](14-active-directory/README.md) | Dominio, DNS y sesiones verificadas. El caso enlaza la ampliación de auditoría y GPO. |
 | [13 · TLS y Wireshark](13-apache-ssl-wireshark/README.md) | Capturas comparables de HTTP y HTTPS y análisis de visibilidad. |
 | [17 · Permisos y privilegios en Linux](17-linux-privesc/README.md) | Evidencias de UID y EUID y controles defensivos pendientes de validar. |
+| [Persistencia SSH en Linux](casos/ssh-persistencia-linux/README.md) | Acceso como root por clave en una sesión nueva. Correlación de registros y revocación pendientes. |
+| [09 · Evaluación de MS17-010 en Windows](09-windows-ms17-010/README.md) | Evidencia de ejecución como SYSTEM y revisión de configuraciones inseguras en un servidor heredado. |
 
 ## Otros informes
 

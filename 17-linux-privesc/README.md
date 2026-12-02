@@ -8,6 +8,8 @@ Esta práctica estudia cómo una cuenta de servicio con pocos privilegios puede 
 
 Este informe ocupa el **número 17 de la ruta del portafolio**. La portada y los pies de página usan la identidad SACZN Cybersecurity.
 
+El [caso de persistencia SSH](../casos/ssh-persistencia-linux/README.md) documenta el acceso posterior por clave y las comprobaciones defensivas pendientes.
+
 ## Entorno y alcance
 
 | Componente | Configuración documentada |

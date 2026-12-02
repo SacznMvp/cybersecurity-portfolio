@@ -4,11 +4,11 @@
 
 
 
-**19 prácticas · 7 casos con informe · 1 guía de entorno · 11 planificadas.**
+**19 prácticas numeradas · 8 con informe · 1 guía de entorno · 10 planificadas. Hay además 1 caso complementario con informe.**
 
 ## Prácticas con informe
 
-Los informes y sus evidencias se pueden abrir desde la [portada del portafolio](README.md#casos-destacados-para-soc). Corresponden a las prácticas 10–14, 16 y 17. Algunas aún tienen verificaciones pendientes, como la restauración de Apache y las pruebas de remediación en Linux.
+Los informes y sus evidencias se pueden abrir desde la [portada del portafolio](README.md#casos-destacados-para-soc). Corresponden a las prácticas 9–14, 16 y 17. La [práctica 9 sobre MS17-010](09-windows-ms17-010/README.md) documenta la prueba de Windows. El [caso de persistencia SSH](casos/ssh-persistencia-linux/README.md) complementa la práctica 17. Algunas aún tienen verificaciones pendientes, como la restauración de Apache y las pruebas de remediación en Linux.
 
 La [práctica 1 de VirtualBox y Kali](01-laboratorio-virtual/README.md) documenta el entorno base. Queda como referencia para preparar las máquinas y recuperar instantáneas.
 
@@ -22,7 +22,7 @@ La [práctica 1 de VirtualBox y Kali](01-laboratorio-virtual/README.md) document
 | 05 · Firewall | [12 · Operación de Apache](12-apache-vhost/README.md) |
 | 15 · Auditoría de Active Directory | [14 · Active Directory](14-active-directory/README.md) |
 
-La tabla inferior conserva la numeración y los estados originales de los temas pendientes. Las actividades integradas pueden documentarse dentro del informe del caso correspondiente.
+La tabla inferior conserva la numeración de los temas pendientes. Las actividades integradas pueden documentarse dentro del informe del caso correspondiente.
 
 ## Prácticas pendientes de ejecutar
 
@@ -37,7 +37,6 @@ Una guía preparada describe el trabajo previsto. El resultado se documenta cuan
 | 6 | Cracking de contraseñas (Hashcat, John the Ripper) | 🟡 | Planificada |
 | 7 | [Criptografía con OpenSSL y GPG](./07-criptografia-openssl-gpg) | 🟡 | Planificada · OpenSSL ya usado en la práctica 13 |
 | 8 | Escaneo de vulnerabilidades (OpenVAS) | 🟠 | Planificada |
-| 9 | Explotación guiada con Metasploit | 🔴 | Planificada |
 | 15 | [Ataque y defensa sobre Active Directory](./15-ad-ataque-defensa) | 🔴 | Planificada · continúa la práctica 14 |
 | 18 | Forense y respuesta a incidentes (Autopsy, Volatility) | 🔴 | Planificada |
 | 19 | IDS con Suricata | 🟠 | Planificada |
