@@ -2,7 +2,7 @@
 
 **Autor:** Saúl Cabezas Guevara (SacznMvp) · **Estado:** prueba documentada; remediación y retest pendientes.
 
-[Portafolio](../../README.md) · [English](README.en.md) · [Informe PDF](informe-persistencia-ssh-linux.pdf) · [Práctica 17](../../17-linux-privesc/README.md)
+[Portafolio](../../README.md) · [English](README.en.md) · [Informe PDF · 4 páginas](informe-persistencia-ssh-linux.pdf) · [Práctica 17](../../17-linux-privesc/README.md)
 
 ## Entorno y resultado
 

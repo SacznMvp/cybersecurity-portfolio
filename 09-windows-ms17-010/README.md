@@ -2,7 +2,7 @@
 
 **Autor:** Saúl Cabezas Guevara (SacznMvp) · **Estado:** prueba documentada; remediación y retest pendientes.
 
-[Portafolio](../README.md) · [English](README.en.md) · [Informe PDF](informe-windows-ms17-010.pdf)
+[Portafolio](../README.md) · [English](README.en.md) · [Informe PDF · 4 páginas](informe-windows-ms17-010.pdf)
 
 ## Entorno y resultado
 
