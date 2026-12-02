@@ -6,7 +6,7 @@
 
 Soy estudiante de ciberseguridad. En **SACZN Cybersecurity** documento las pruebas que hago en laboratorio, la evidencia que obtengo y qué queda por validar.
 
-**9 casos con informe** · **1 guía de entorno**
+**14 casos con informe** · **1 guía de entorno**
 
 ## Casos destacados para SOC
 
@@ -26,6 +26,20 @@ Soy estudiante de ciberseguridad. En **SACZN Cybersecurity** documento las prueb
 | [12 · Operación de Apache](12-apache-vhost/README.md) | Despliegue documentado. La restauración en una máquina virtual sigue pendiente. | [PDF](12-apache-vhost/informe-practica12.pdf) |
 | [11 · Seguridad web con OWASP Juice Shop](11-owasp-juice-shop/README.md) | Hallazgos de seguridad web documentados con evidencias del laboratorio. | [PDF](11-owasp-juice-shop/informe-practica11.pdf) |
 | [10 · Análisis estático de Android](10-android-reversing/README.md) | Revisión del APK, sus recursos y el código de la actividad de inicio de sesión. | [PDF](10-android-reversing/informe-practica10.pdf) |
+
+## Guías complementarias con informe
+
+Prácticas más cortas, cada una con su propio informe en PDF, pensadas para reforzar un fundamento que ya aparece en un caso más grande.
+
+| Guía | Qué demuestra | Informe |
+|---|---|---|
+| [02 · Terminal y permisos de Linux](guias/02-linux-cli-permisos/README.md) | La prueba documenta la identidad efectiva que resulta de un permiso SUID inseguro. | [PDF](guias/02-linux-cli-permisos/informe-practica02.pdf) |
+| [03 · Redes y análisis de paquetes](guias/03-redes-wireshark-tcpdump/README.md) | Captura comparable de HTTP en claro frente a tráfico TLS cifrado, más una consulta DNS. | [PDF](guias/03-redes-wireshark-tcpdump/informe-practica03.pdf) |
+| [04 · Reconocimiento con Nmap](guias/04-nmap-reconocimiento/README.md) | Detección de versión y scripts por defecto sobre servicios propios, verificada al apagarlos. | [PDF](guias/04-nmap-reconocimiento/informe-practica04.pdf) |
+| [05 · Firewall con iptables y ufw](guias/05-firewall-iptables-ufw/README.md) | Un puerto pasa de abierto a filtrado al aplicar una regla, y vuelve a responder al revertirla. | [PDF](guias/05-firewall-iptables-ufw/informe-practica05.pdf) |
+| [07 · Criptografía con OpenSSL y GPG](guias/07-criptografia-openssl-gpg/README.md) | Una firma digital pasa de válida a inválida al modificar una sola línea del archivo firmado. | [PDF](guias/07-criptografia-openssl-gpg/informe-practica07.pdf) |
+
+Estas cinco prácticas se documentaron en un contenedor Linux en la nube. Los informes incluyen extractos de terminal.
 
 ## Herramientas Python
 

@@ -2,21 +2,21 @@
 
 [Volver al portafolio](README.md)
 
-**19 prácticas numeradas** · 8 con informe · 1 guía de entorno · 10 planificadas. El portafolio incluye además un caso complementario de persistencia SSH.
+**19 prácticas numeradas** · 13 con informe · 1 guía de entorno · 5 planificadas. El portafolio incluye además un caso complementario de persistencia SSH.
 
 ## Prácticas 01 a 19
 
-Los números identifican tu ruta de aprendizaje. Las guías pendientes están en [guias/](guias/README.md) y los proyectos planificados aparecen aquí.
+La tabla reúne las 19 prácticas. En [guias/](guias/README.md) están los cinco informes de fundamentos y la guía pendiente de Active Directory.
 
 | N.º | Práctica | Estado | Evidencia o siguiente paso |
 |---|---|---|---|
 | 01 | [Entorno VirtualBox y Kali](01-laboratorio-virtual/README.md) | Guía de entorno | Guía de entorno con arranque y restauración de instantánea comprobados. |
-| 02 | [Terminal y permisos de Linux](guias/02-linux-cli-permisos/README.md) | Guía pendiente | Complementa [17 · Permisos y privilegios](17-linux-privesc/README.md). |
-| 03 | [Redes y análisis de paquetes](guias/03-redes-wireshark-tcpdump/README.md) | Guía pendiente | Complementa [13 · TLS y Wireshark](13-apache-ssl-wireshark/README.md). |
-| 04 | [Reconocimiento con Nmap](guias/04-nmap-reconocimiento/README.md) | Guía pendiente | Complementa [11 · Seguridad web](11-owasp-juice-shop/README.md). |
-| 05 | [Firewall con iptables y UFW](guias/05-firewall-iptables-ufw/README.md) | Guía pendiente | Complementa [12 · Operación de Apache](12-apache-vhost/README.md). |
+| 02 | [Terminal y permisos de Linux](guias/02-linux-cli-permisos/README.md) | Con informe | Prueba de identidad efectiva con un permiso SUID inseguro. Complementa [17 · Permisos y privilegios](17-linux-privesc/README.md). |
+| 03 | [Redes y análisis de paquetes](guias/03-redes-wireshark-tcpdump/README.md) | Con informe | Extractos de tcpdump con TCP, HTTP en claro, TLS y DNS. Complementa [13 · TLS y Wireshark](13-apache-ssl-wireshark/README.md). |
+| 04 | [Reconocimiento con Nmap](guias/04-nmap-reconocimiento/README.md) | Con informe | Detección de versión y verificación tras detener los servicios. Complementa [11 · Seguridad web](11-owasp-juice-shop/README.md). |
+| 05 | [Firewall con iptables y UFW](guias/05-firewall-iptables-ufw/README.md) | Con informe | Puerto bloqueado y reabierto, verificado con Nmap y curl. Complementa [12 · Operación de Apache](12-apache-vhost/README.md). |
 | 06 | Auditoría de contraseñas con Hashcat y John the Ripper | Planificada | Intermedio |
-| 07 | [Criptografía con OpenSSL y GPG](guias/07-criptografia-openssl-gpg/README.md) | Guía pendiente | Complementa [13 · TLS y Wireshark](13-apache-ssl-wireshark/README.md). |
+| 07 | [Criptografía con OpenSSL y GPG](guias/07-criptografia-openssl-gpg/README.md) | Con informe | Hashing, cifrado AES y una firma GPG que se invalida al modificar el archivo. Complementa [13 · TLS y Wireshark](13-apache-ssl-wireshark/README.md). |
 | 08 | Evaluación de vulnerabilidades con OpenVAS | Planificada | Intermedio-alto |
 | 09 | [MS17-010 en Windows](09-windows-ms17-010/README.md) | Con informe | Impacto observado. Remediación pendiente de verificar. |
 | 10 | [Análisis estático de Android](10-android-reversing/README.md) | Con informe | Informe y capturas del análisis del APK. |

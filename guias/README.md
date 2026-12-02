@@ -1,5 +1,12 @@
-# Guías de prácticas pendientes
+# Prácticas de apoyo
 
-Cada guía indica el trabajo previsto y las evidencias que quedan por reunir. La [ruta de aprendizaje](../ROADMAP.md#prácticas-01-a-19) enlaza cada guía con el informe donde puede aportar una comprobación.
+[Portafolio](../README.md) · [Ruta de aprendizaje](../ROADMAP.md#prácticas-01-a-19)
 
-[Volver al portafolio](../README.md)
+| Práctica | Estado |
+|---|---|
+| [02 · Terminal y permisos de Linux](02-linux-cli-permisos/README.md) | Con informe |
+| [03 · Redes y análisis de paquetes](03-redes-wireshark-tcpdump/README.md) | Con informe |
+| [04 · Reconocimiento con Nmap](04-nmap-reconocimiento/README.md) | Con informe |
+| [05 · Firewall con iptables y UFW](05-firewall-iptables-ufw/README.md) | Con informe |
+| [07 · Criptografía con OpenSSL y GPG](07-criptografia-openssl-gpg/README.md) | Con informe |
+| [15 · Active Directory](15-ad-ataque-defensa/README.md) | Guía pendiente |

@@ -6,7 +6,7 @@
 
 I am a cybersecurity student. At **SACZN Cybersecurity**, I document the tests I run in my lab, the evidence I collect, and the checks still to be done.
 
-**9 case reports** · **1 lab setup guide**
+**14 case reports** · **1 lab setup guide**
 
 ## Featured SOC cases
 
@@ -28,6 +28,20 @@ I am a cybersecurity student. At **SACZN Cybersecurity**, I document the tests I
 | [10 · Android static analysis](10-android-reversing/README.md) | Review of the APK, its resources and the login activity code. | [PDF](10-android-reversing/informe-practica10.pdf) |
 
 PDF reports are in Spanish.
+
+## Supporting guides with a report
+
+Shorter labs, each with its own PDF report, meant to reinforce a fundamental that already appears in a larger case.
+
+| Guide | What it shows | Report |
+|---|---|---|
+| [02 · Linux terminal and permissions](guias/02-linux-cli-permisos/README.md) | The test documents the effective identity observed with an unsafe SUID permission. | [PDF](guias/02-linux-cli-permisos/informe-practica02.pdf) |
+| [03 · Networking and packet analysis](guias/03-redes-wireshark-tcpdump/README.md) | Side-by-side capture of plaintext HTTP versus encrypted TLS traffic, plus a DNS query. | [PDF](guias/03-redes-wireshark-tcpdump/informe-practica03.pdf) |
+| [04 · Nmap reconnaissance](guias/04-nmap-reconocimiento/README.md) | Version detection and default scripts against own services, verified after stopping them. | [PDF](guias/04-nmap-reconocimiento/informe-practica04.pdf) |
+| [05 · Firewall with iptables and ufw](guias/05-firewall-iptables-ufw/README.md) | A port goes from open to filtered after a rule is applied, and answers again once it's removed. | [PDF](guias/05-firewall-iptables-ufw/informe-practica05.pdf) |
+| [07 · Cryptography with OpenSSL and GPG](guias/07-criptografia-openssl-gpg/README.md) | A digital signature goes from valid to invalid after a single line is changed in the signed file. | [PDF](guias/07-criptografia-openssl-gpg/informe-practica07.pdf) |
+
+These five labs were documented in a cloud Linux container. The reports include terminal excerpts.
 
 ## Python tools
 
