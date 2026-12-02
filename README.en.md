@@ -2,7 +2,7 @@
 
 **Junior SOC / Blue Team · Detection and triage · Networking · Windows and Linux**
 
-[Español](README.md) · [Learning roadmap (Spanish)](ROADMAP.md) · [GitHub](https://github.com/SacznMvp) · [YouTube · SACZN Cybersecurity](https://www.youtube.com/@SACZNCybersecurity)
+[Español](README.md) · [Labs 01–19 (Spanish)](ROADMAP.md#prácticas-01-a-19) · [GitHub](https://github.com/SacznMvp) · [YouTube · SACZN Cybersecurity](https://www.youtube.com/@SACZNCybersecurity)
 
 I am a cybersecurity student. At **SACZN Cybersecurity**, I document the tests I run in my lab, the evidence I collect, and the checks still to be done.
 

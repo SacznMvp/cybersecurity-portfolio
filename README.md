@@ -2,7 +2,7 @@
 
 **SOC / Blue Team junior · Detección y triaje · Redes · Windows y Linux**
 
-[English](README.en.md) · [Ruta de aprendizaje](ROADMAP.md) · [GitHub](https://github.com/SacznMvp) · [YouTube · SACZN Cybersecurity](https://www.youtube.com/@SACZNCybersecurity)
+[English](README.en.md) · [Prácticas 01–19](ROADMAP.md#prácticas-01-a-19) · [GitHub](https://github.com/SacznMvp) · [YouTube · SACZN Cybersecurity](https://www.youtube.com/@SACZNCybersecurity)
 
 Soy estudiante de ciberseguridad. En **SACZN Cybersecurity** documento las pruebas que hago en laboratorio, la evidencia que obtengo y qué queda por validar.
 
