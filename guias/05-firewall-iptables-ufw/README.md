@@ -4,7 +4,7 @@
 
 [Ruta de aprendizaje](../../ROADMAP.md) · [Todas las guías](../README.md) · [Portafolio](../../README.md) · [Informe PDF (3 páginas)](informe-practica05.pdf)
 
-Configuración de reglas de firewall en Linux con `iptables` y `ufw`, verificando con Nmap y `curl` el efecto real de cada regla: antes, durante y después de aplicarla.
+Prueba de bloqueo y recuperación de un servicio HTTP con `iptables`, verificada con Nmap y `curl`. Se documenta también la configuración de una política de entrada con UFW.
 
 ## Entorno y alcance
 
@@ -14,7 +14,13 @@ Configuración de reglas de firewall en Linux con `iptables` y `ufw`, verificand
 | Herramientas | `iptables` 1.8.10, `ufw` 0.36.2, Nmap, curl |
 | Objetivo | Servidor HTTP propio en el puerto 8080 |
 
-> ⚠️ **Nota de entorno:** ejecutado en el contenedor Linux de este laboratorio, no en la VM Ubuntu de las prácticas 12–13. La metodología (línea base → regla → verificación → reversión) es la misma que se aplicaría allí.
+La sesión se documentó desde la terminal del contenedor.
+
+## Evidencia disponible
+
+Las figuras son extractos de terminal maquetados para el informe. La entrega no incluye un registro íntegro de la sesión.
+
+La entrega registra el puerto abierto, el filtrado tras aplicar la regla DROP de iptables y una respuesta HTTP 200 tras retirarla. De UFW se documentó la configuración. Los registros de bloqueo quedan por recoger.
 
 ## Procedimiento y resultados
 
@@ -53,7 +59,7 @@ HTTP 000
 
 ![Nmap ve el puerto filtrado; curl no obtiene respuesta](assets/p05-03.png)
 
-El puerto pasa de **`open`** a **`filtered`**: Nmap ya no recibe ni siquiera un rechazo (RST), lo que indica que los paquetes se descartan silenciosamente (`DROP`). `curl` confirma lo mismo desde la capa de aplicación: `HTTP 000` significa que no hubo ninguna respuesta dentro del tiempo límite — el servicio sigue corriendo, pero el firewall no deja llegar el tráfico.
+El puerto pasa de **`open`** a **`filtered`**. Ese resultado concuerda con la regla DROP configurada en la prueba. `curl` muestra `HTTP 000`, lo que indica que no recibió un código de respuesta HTTP.
 
 ### 4. Reversión y confirmación
 
@@ -96,12 +102,13 @@ To                         Action      From
 | Regla `LOG` antes del `DROP` | El orden importa en `iptables`: la regla de registro debe evaluarse antes de que el paquete se descarte, si se quiere ver también los paquetes bloqueados |
 | Política por defecto "denegar entrada" | Reduce la superficie de ataque a solo los puertos explícitamente permitidos, en vez de depender de recordar cerrar cada servicio nuevo |
 
-## Límites y próximos pasos
+## Límites y verificación pendiente
 
 - La prueba usa un único host con reglas locales; no hay una topología de red con un atacante en un segmento distinto.
 - Se documentó la configuración de UFW. La entrega no incluye una prueba de conectividad independiente con UFW.
 - No se revisó el archivo de log generado por la regla `LOG` (en este contenedor, sin `rsyslog`, no hay `/var/log/kern.log` donde consultarlo).
-- Próximo paso: repetir en la VM Ubuntu de la práctica 12, con un segundo equipo en la misma red interna actuando como el que escanea, y revisar el registro real de paquetes bloqueados.
+
+**Evidencia para una nueva ejecución.** Guardar un TXT fechado con las salidas de Nmap y curl en las tres fases. Para UFW, registrar una prueba de conectividad aparte y los registros de bloqueo si están disponibles.
 
 ## Fundamentos aplicados
 

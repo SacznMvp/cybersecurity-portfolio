@@ -41,7 +41,7 @@ Shorter labs, each with its own PDF report, meant to reinforce a fundamental tha
 | [05 · Firewall with iptables and ufw](guias/05-firewall-iptables-ufw/README.md) | A port goes from open to filtered after a rule is applied, and answers again once it's removed. | [PDF](guias/05-firewall-iptables-ufw/informe-practica05.pdf) |
 | [07 · Cryptography with OpenSSL and GPG](guias/07-criptografia-openssl-gpg/README.md) | A digital signature goes from valid to invalid after a single line is changed in the signed file. | [PDF](guias/07-criptografia-openssl-gpg/informe-practica07.pdf) |
 
-These five labs were documented in a cloud Linux container. The reports include terminal excerpts.
+These five labs were documented from the terminal of a cloud-hosted Ubuntu container. Each report identifies the available excerpts and the evidence to collect on a rerun.
 
 ## Python tools
 

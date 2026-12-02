@@ -14,7 +14,13 @@ Descubrimiento de host, puertos y servicios con Nmap sobre servicios propios de 
 | Herramientas | Nmap 7.94SVN |
 | Objetivos | `127.0.0.1`: un servidor HTTP de prueba (puerto 8080) y un servicio que imita el banner de OpenSSH (puerto 2222), ambos propios y desechables |
 
-> ⚠️ **Nota de entorno:** ejecutado contra servicios propios en un contenedor Linux en la nube, no contra la red interna de VirtualBox de la [práctica 11](../../11-owasp-juice-shop/README.md). El objetivo es demostrar el uso de las banderas de Nmap con evidencia real, no sustituir ese laboratorio.
+La sesión se documentó desde la terminal del contenedor.
+
+## Evidencia disponible
+
+Las figuras son extractos de terminal maquetados para el informe. La entrega no incluye un registro íntegro de la sesión.
+
+Las figuras muestran dos puertos abiertos y su estado tras detener los servicios. El banner SSH en el puerto 2222 se simuló en el laboratorio. La detección del banner ilustra qué información recibió Nmap. No demuestra que OpenSSH esté instalado.
 
 ## Procedimiento y resultados
 
@@ -34,7 +40,7 @@ PORT     STATE  SERVICE VERSION
 Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
 ```
 
-Con `-sV`, Nmap no solo dice que un puerto está abierto: identifica el servicio y, cuando es posible, su versión exacta a partir del banner que devuelve (aquí, el banner simulado `SSH-2.0-OpenSSH_9.6p1 Ubuntu-3ubuntu13`).
+Con `-sV`, Nmap estima el servicio y la versión a partir de las respuestas que recibe. En este ejercicio, el nombre y la versión de OpenSSH provienen de un banner simulado.
 
 ### 2. Scripts por defecto (`-sC`)
 
@@ -68,11 +74,12 @@ Al repetir el escaneo después de detener ambos servicios de prueba, los puertos
 | Los scripts de prueba generan tráfico hacia el servicio | Generan tráfico detectable; un IDS/IPS debería alertar sobre escaneos con múltiples scripts en poco tiempo |
 | El estado de puertos cambia con el tiempo | Un inventario de activos debe actualizarse periódicamente, no asumir un escaneo único como válido indefinidamente |
 
-## Límites y próximos pasos
+## Límites y verificación pendiente
 
 - Los "objetivos" son procesos propios en el mismo contenedor, no equipos distintos en una red real; no hay salto de red ni enrutamiento real que observar.
 - El banner de SSH en el puerto 2222 es simulado (un socket que solo envía el texto del banner), no un servidor OpenSSH real.
-- Próximo paso: repetir este escaneo contra la red interna `SacznRed` de la práctica 14, con varios hosts reales (Windows Server, Windows 10) para comparar la huella de sistemas operativos distintos.
+
+**Evidencia para una nueva ejecución.** Guardar las salidas completas del escaneo antes y después, con fecha y lista de servicios de prueba. Contrastar los resultados con el inventario del equipo.
 
 ## Fundamentos aplicados
 

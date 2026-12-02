@@ -4,7 +4,7 @@
 
 [Ruta de aprendizaje](../../ROADMAP.md) · [Todas las guías](../README.md) · [Portafolio](../../README.md) · [Informe PDF (3 páginas)](informe-practica03.pdf)
 
-Captura de tráfico real con `tcpdump` para entender el establecimiento de una conexión TCP, una consulta DNS y una petición HTTP, comparando una comunicación en texto plano con una cifrada (TLS).
+Análisis de tráfico de laboratorio con `tcpdump` para entender el establecimiento de una conexión TCP, una consulta DNS y una petición HTTP, comparando una comunicación en texto plano con una cifrada (TLS).
 
 ## Entorno y alcance
 
@@ -13,7 +13,13 @@ Captura de tráfico real con `tcpdump` para entender el establecimiento de una c
 | Sistema | Ubuntu 24.04 LTS (contenedor Linux en la nube) |
 | Herramientas | `tcpdump` 4.99.4, `openssl s_server`/`s_client`, servidor HTTP de prueba en Python |
 
-> ⚠️ **Nota de entorno:** igual que la práctica 2, se ejecutó en un contenedor Linux en la nube, sin interfaz gráfica. No hay capturas de Wireshark como en la [práctica 13](../../13-apache-ssl-wireshark/README.md): el análisis se hizo con `tcpdump` en modo texto, que lee el mismo formato `.pcap`. Aquí se publican extractos de `tcpdump`. El ZIP no contiene los PCAP originales.
+La sesión se documentó desde la terminal del contenedor.
+
+## Evidencia disponible
+
+Las figuras son extractos de terminal maquetados para el informe. La entrega no incluye un registro íntegro de la sesión.
+
+Los extractos de tcpdump muestran la conexión TCP, una petición HTTP legible, un bloque TLS opaco y el par consulta-respuesta DNS. La entrega no incluye los PCAP originales. El análisis documentado se hizo con tcpdump en terminal.
 
 ## Procedimiento y resultados
 
@@ -62,7 +68,7 @@ rx..@lO@.... .......g..)....1.....	. ..z]{cul....H, .
 
 ![Captura de TLS: contenido completamente ilegible](assets/p03-04.png)
 
-No hay texto legible: ni URL, ni cabeceras, ni contenido. Solo se distinguen el handshake TLS inicial y, después, bloques de `Application Data` opacos — la misma idea que documenta la [práctica 13](../../13-apache-ssl-wireshark/README.md), aquí comprobada con una captura propia.
+En el extracto TLS se ven los extremos de la conexión y un bloque de datos opaco. El contenido de la aplicación no se puede leer en ese fragmento. La [práctica 13](../../13-apache-ssl-wireshark/README.md) compara la visibilidad con Wireshark.
 
 ### 3. Consulta DNS
 
@@ -85,11 +91,11 @@ Se ve la pregunta (`A? github.com`) y la respuesta (`A 140.82.112.3`). El identi
 | TLS oculta el contenido pero no el handshake | La captura muestra metadatos de conexión. La visibilidad del nombre del servidor depende de la configuración de TLS. |
 | `tcpdump` permite una primera lectura en modo texto | Útil para triaje rápido por SSH en un servidor sin entorno gráfico |
 
-## Límites y próximos pasos
+## Límites y verificación pendiente
 
 - El tráfico se generó contra servicios propios de laboratorio (HTTP y TLS locales), no contra servidores de producción.
-- No se ejecutó sobre la VM de VirtualBox del resto del portafolio, por lo que no hay capturas de Wireshark con interfaz gráfica.
-- Próximo paso: repetir la captura en la VM de la práctica 13 y abrir los `.pcap` directamente en Wireshark para contrastar.
+
+**Evidencia para una nueva ejecución.** Guardar los PCAP de tráfico de prueba y la salida original de tcpdump con interfaz y hora. Abrir los PCAP en Wireshark y anotar qué se ve en cada flujo.
 
 ---
 > ⚠️ Nota: tráfico generado contra servicios propios de laboratorio y una consulta DNS pública de ejemplo, con fines exclusivamente educativos. Las figuras muestran extractos del ejercicio.

@@ -39,7 +39,7 @@ Prácticas más cortas, cada una con su propio informe en PDF, pensadas para ref
 | [05 · Firewall con iptables y ufw](guias/05-firewall-iptables-ufw/README.md) | Un puerto pasa de abierto a filtrado al aplicar una regla, y vuelve a responder al revertirla. | [PDF](guias/05-firewall-iptables-ufw/informe-practica05.pdf) |
 | [07 · Criptografía con OpenSSL y GPG](guias/07-criptografia-openssl-gpg/README.md) | Una firma digital pasa de válida a inválida al modificar una sola línea del archivo firmado. | [PDF](guias/07-criptografia-openssl-gpg/informe-practica07.pdf) |
 
-Estas cinco prácticas se documentaron en un contenedor Linux en la nube. Los informes incluyen extractos de terminal.
+Estas cinco prácticas se documentaron desde la terminal de un contenedor Ubuntu en la nube. Cada informe identifica los extractos disponibles y qué evidencia conviene guardar en una nueva ejecución.
 
 ## Herramientas Python
 

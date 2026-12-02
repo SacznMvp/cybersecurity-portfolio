@@ -13,7 +13,13 @@ Hashing para verificar integridad, cifrado simétrico con OpenSSL, y un par de c
 | Sistema | Ubuntu 24.04 LTS (contenedor Linux en la nube) |
 | Herramientas | OpenSSL 3.x, GnuPG 2.4.4 |
 
-> ⚠️ **Nota de entorno:** ejecutado en el contenedor Linux de este laboratorio. El certificado autofirmado de la [práctica 13](../../13-apache-ssl-wireshark/README.md) usa los mismos conceptos de OpenSSL (par de claves, cifrado asimétrico) aplicados a TLS; aquí se practican de forma aislada con archivos.
+La sesión se documentó desde la terminal del contenedor.
+
+## Evidencia disponible
+
+Las figuras son extractos de terminal maquetados para el informe. La entrega no incluye un registro íntegro de la sesión.
+
+Las figuras reproducen hashes abreviados y las salidas de GPG antes y después del cambio del archivo firmado. La entrega incluye una prueba de cifrado y descifrado. Los hashes abreviados sirven para ilustrar el cambio. La comparación independiente requiere los valores completos y el archivo original.
 
 ## Procedimiento y resultados
 
@@ -92,11 +98,12 @@ gpg: BAD signature from "SACZN Lab <lab@saczn.local>" [ultimate]
 | Cifrado simétrico vs asimétrico | El simétrico es más rápido pero exige compartir la clave de forma segura; el asimétrico resuelve ese problema a costa de más cómputo — TLS (práctica 13) usa ambos: asimétrico para el handshake, simétrico para los datos |
 | Firma digital | Una alerta de "archivo de configuración modificado" se puede verificar objetivamente si el archivo original estaba firmado |
 
-## Límites y próximos pasos
+## Límites y verificación pendiente
 
 - La clave GPG se generó sin frase de contraseña (`--passphrase ""`) para automatizar la demostración; en un uso real, la clave privada debe protegerse con una frase fuerte.
 - No se practicó la gestión de confianza entre claves (web of trust) ni la revocación de claves.
-- Próximo paso: relacionar esto con el certificado autofirmado de la práctica 13, explicando por qué un certificado autofirmado no resuelve el problema de confianza que sí resuelve una Autoridad de Certificación.
+
+**Evidencia para una nueva ejecución.** Guardar las salidas originales con los hashes completos, el archivo de muestra y su firma. Registrar la verificación antes y después del cambio con una clave pública de prueba.
 
 ## Fundamentos aplicados
 

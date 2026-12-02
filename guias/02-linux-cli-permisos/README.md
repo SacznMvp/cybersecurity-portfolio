@@ -13,7 +13,13 @@ Esta práctica cubre el modelo de permisos de Unix (propietario/grupo/otros, `um
 | Sistema | Ubuntu 24.04 LTS (contenedor Linux en la nube) |
 | Herramientas | Bash, `useradd`/`groupadd`, `chmod`, `chown`, `umask`, `find`, `su` |
 
-> ⚠️ **Nota de entorno:** esta práctica se ejecutó en un contenedor Linux en la nube, no en una VM de VirtualBox. El contenido es equivalente (misma distribución, mismas herramientas), pero no hay capturas de pantalla de escritorio. Por la misma razón, este contenedor no tiene `/var/log/auth.log` ni `rsyslog` corriendo: es una imagen mínima para ejecutar comandos, no un sistema completo con journald/syslog (ver sección 4).
+La sesión se documentó desde la terminal del contenedor.
+
+## Evidencia disponible
+
+Las figuras son extractos de terminal maquetados para el informe. La entrega no incluye un registro íntegro de la sesión.
+
+La entrega muestra el inventario SUID, los permisos de archivos de prueba y una comprobación de identidad en el escenario preparado. La prueba no aporta un registro de autenticación del contenedor.
 
 ## Procedimiento y resultados
 
@@ -92,11 +98,11 @@ Este contenedor no genera `/var/log/auth.log` porque no corre `rsyslog`/`journal
 | `sudo` sin restricciones para todo el grupo `%sudo` | En producción, limitar por usuario y por comando en `/etc/sudoers.d/` |
 | `umask` por defecto (`022`) deja archivos legibles por todos | Usar `umask 027` o más estricto en servidores con datos sensibles |
 
-## Límites y próximos pasos
+## Límites y verificación pendiente
 
 - La demostración usa una copia de `bash`, no un binario vulnerable real encontrado en el sistema: el objetivo es ilustrar el mecanismo, no reportar un hallazgo del contenedor.
-- No se ejecutó sobre la VM de VirtualBox del resto del portafolio, por lo que no hay captura de escritorio equivalente a las prácticas 10–17.
-- Próximo paso: repetir la búsqueda de SUID y la revisión de `/var/log/auth.log` en una VM Ubuntu/Kali real, con capturas de pantalla.
+
+**Evidencia para una nueva ejecución.** Guardar la salida de identidad, propietario y permisos antes y después de corregir la configuración. En una VM con auditoría habilitada, guardar un evento de autenticación como evidencia aparte.
 
 ## Fundamentos aplicados
 
