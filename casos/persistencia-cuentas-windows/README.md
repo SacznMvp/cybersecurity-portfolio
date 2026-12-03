@@ -1,8 +1,10 @@
 # Persistencia por cuentas en Windows
 
-[Portafolio](../../README.md) · [English](README.en.md) · [Informe PDF](informe-cuentas-administrativas-windows.pdf)
+[Portafolio](../../README.md) · [English](README.en.md) · [Informe PDF · 4 páginas](informe-cuentas-administrativas-windows.pdf)
 
 La entrega muestra una cuenta de prueba activa que figura en el grupo local Administrators de Windows Server 2003.
+
+El PDF reúne dos consultas de la entrega. Una muestra la identidad de partida y la otra, la pertenencia al grupo y el valor del último inicio de sesión.
 
 ## Hallazgo y límites de la evidencia
 
@@ -14,9 +16,9 @@ El laboratorio utilizó Windows Server 2003 y Kali Linux en una red interna de V
 
 La entrega muestra una cuenta de prueba que figura como activa y pertenece a Administrators y Users. El extracto de la consulta muestra Last logon: Never. La pertenencia al grupo acredita el cambio de configuración. Quedan por demostrar el inicio de sesión independiente y el comportamiento tras reiniciar.
 
-![Figura 1. Extracto de la consulta de cuenta con el último inicio de sesión y la pertenencia a grupos.](assets/membresia-local.png)
+![Extracto de la consulta de cuenta con el último inicio de sesión y la pertenencia a grupos.](assets/membresia-local.png)
 
-Figura 1. Extracto de la consulta de cuenta con el último inicio de sesión y la pertenencia a grupos.
+Extracto de la consulta de cuenta con el último inicio de sesión y la pertenencia a grupos.
 
 ### 3. Superficies que conviene revisar
 

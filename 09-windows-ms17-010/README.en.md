@@ -2,7 +2,7 @@
 
 **Status:** lab documented; remediation and retest pending.
 
-[Portfolio](../README.en.md) · [Español](README.md) · [PDF report in Spanish · 4 pages](informe-windows-ms17-010.pdf)
+[Portfolio](../README.en.md) · [Español](README.md) · [PDF in Spanish · 5 pages](informe-windows-ms17-010.pdf)
 
 ## Observed outcome
 

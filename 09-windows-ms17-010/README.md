@@ -2,7 +2,7 @@
 
 **Estado:** prueba documentada; remediación y retest pendientes.
 
-[Portafolio](../README.md) · [English](README.en.md) · [Informe PDF · 4 páginas](informe-windows-ms17-010.pdf)
+[Portafolio](../README.md) · [English](README.en.md) · [Informe PDF · 5 páginas](informe-windows-ms17-010.pdf)
 
 ## Entorno y resultado
 
@@ -21,6 +21,8 @@ El laboratorio muestra una ruta de servicio con espacios y sin comillas, y Alway
 Aislar o retirar el servidor sin soporte. En sistemas con soporte, verificar el parche y la desactivación de SMBv1, restringir el puerto TCP 445 y revisar las configuraciones de servicios e instalación. Registrar qué acceso legítimo se mantiene tras el cambio.
 
 ## Evidencia
+
+El PDF incluye los resultados del escaneo, la identidad de ejecución, la arquitectura y dos consultas de configuración. Las figuras indican su procedencia.
 
 ![Extracto de la figura 3 del informe de laboratorio. La salida confirma la identidad NT AUTHORITY\SYSTEM.](assets/evidencia.png)
 

@@ -22,6 +22,8 @@ Validar primero una vía administrativa legítima. Retirar la clave del escenari
 
 ## Evidencia
 
+El PDF incluye extractos de la sesión de partida y la conexión SSH independiente.
+
 ![Extracto de la figura 3, página 5. La salida de la sesión muestra UID 0 y el nombre de la VM.](assets/evidencia.png)
 
 Extracto de la figura 3, página 5. La salida de la sesión muestra UID 0 y el nombre de la VM.

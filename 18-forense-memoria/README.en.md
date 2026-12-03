@@ -1,6 +1,6 @@
 # Windows memory forensics
 
-[Portfolio](../README.en.md) · [Español](README.md) · [PDF in Spanish](informe-forense-memoria.pdf)
+[Portfolio](../README.en.md) · [Español](README.md) · [PDF in Spanish · 5 pages](informe-forense-memoria.pdf)
 
 ## Observed result
 

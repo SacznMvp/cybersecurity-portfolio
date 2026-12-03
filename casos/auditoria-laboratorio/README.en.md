@@ -1,6 +1,6 @@
 # Lab security assessment summary
 
-[Portfolio](../../README.en.md) · [Español](README.md) · [PDF in Spanish](informe-auditoria-laboratorio.pdf)
+[Portfolio](../../README.en.md) · [Español](README.md) · [PDF in Spanish · 5 pages](informe-auditoria-laboratorio.pdf)
 
 ## Observed result
 

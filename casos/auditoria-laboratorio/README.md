@@ -1,8 +1,10 @@
 # Resumen de auditoría de laboratorio
 
-[Portafolio](../../README.md) · [English](README.en.md) · [Informe PDF](informe-auditoria-laboratorio.pdf)
+[Portafolio](../../README.md) · [English](README.en.md) · [Informe PDF · 5 páginas](informe-auditoria-laboratorio.pdf)
 
 La auditoría reúne hallazgos ya documentados y propone un orden de remediación y verificación para dos máquinas de laboratorio.
+
+El PDF reúne el inventario de nueve hallazgos y dos extractos de los resultados de identidad de Linux y Windows. La prueba de remediación sigue pendiente.
 
 ## Alcance y resultados consolidados
 

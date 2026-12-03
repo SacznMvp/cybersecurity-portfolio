@@ -1,8 +1,10 @@
 # Análisis forense de memoria
 
-[Portafolio](../README.md) · [English](README.en.md) · [Informe PDF](informe-forense-memoria.pdf)
+[Portafolio](../README.md) · [English](README.en.md) · [Informe PDF · 5 páginas](informe-forense-memoria.pdf)
 
 Con Volatility 3 se identificó Windows 7 SP1 x64 y se examinó el árbol de procesos. El análisis resolvió una de las tres pistas.
+
+El PDF añade extractos de la versión, el listado de archivos, la identificación de formato y las filas del árbol de procesos. Las dos pistas restantes y Autopsy siguen pendientes.
 
 ## Preparación e integridad del volcado
 
@@ -14,9 +16,9 @@ Las tres entregas documentan la preparación de Volatility, la verificación del
 
 El ejercicio usa el archivo 7z del reto MemLabs Lab 1 y el volcado RAW extraído. Los dos MD5 documentados coinciden con los valores de referencia de MemLabs. Los SHA-256 de la figura son los valores registrados en la entrega y sirven para comparar copias de esos archivos.
 
-![Figura 1. Extracto de la tabla de huellas del archivo comprimido y del volcado RAW.](assets/huellas-archivos.png)
+![Extracto de la tabla de huellas del archivo comprimido y del volcado RAW.](assets/huellas-archivos.png)
 
-Figura 1. Extracto de la tabla de huellas del archivo comprimido y del volcado RAW.
+Extracto de la tabla de huellas del archivo comprimido y del volcado RAW.
 
 El comando file reconoce el contenedor como 7-Zip y devuelve data para el volcado extraído. La identificación de Windows se obtiene del análisis posterior con Volatility.
 
@@ -26,9 +28,9 @@ Fuentes de referencia: MemLabs Lab 1, de P. Abhiram Kumar, y documentación de V
 
 ### 3. Identificación del sistema y procesos
 
-![Figura 2. Extracto de windows.info con arquitectura de 64 bits y compilación 7601.17514.](assets/perfil-windows.png)
+![Extracto de windows.info con arquitectura de 64 bits y compilación 7601.17514.](assets/perfil-windows.png)
 
-Figura 2. Extracto de windows.info con arquitectura de 64 bits y compilación 7601.17514.
+Extracto de windows.info con arquitectura de 64 bits y compilación 7601.17514.
 
 La salida identifica Windows 7 SP1 x64. El árbol de procesos documentado incluye cmd.exe, mspaint.exe y WinRAR.exe. Su presencia orientó la búsqueda de artefactos y no establece por sí sola que cada proceso fuera malicioso.
 
