@@ -27,7 +27,7 @@ Un certificado autofirmado puede autenticar al servidor si se establece su confi
 Referencias: [TLS 1.3](https://www.rfc-editor.org/rfc/rfc8446.html) · [Apache mod_ssl](https://httpd.apache.org/docs/2.4/mod/mod_ssl.html).
 
 
-## Evidencia del informe original
+## Evidencia del laboratorio
 
 ![Página 9: intercambio TLS con datos de aplicación cifrados.](assets/pagina-09-1.png)
 
@@ -39,7 +39,7 @@ Página 11: petición HTTP y cabeceras legibles en la captura.
 
 ## Informe y trazabilidad
 
-[Leer informe original](informe-practica13.pdf) · [Notas de revisión técnica](../docs/REVISION-TECNICA.md) · [Portafolio](../README.md)
+[Leer informe revisado](informe-practica13.pdf) · [Notas de revisión técnica](../docs/REVISION-TECNICA.md) · [Portafolio](../README.md)
 
 Las imágenes son extracciones de las páginas indicadas en su nombre, sin recrear resultados. El PDF histórico conserva su redacción original; las precisiones de este README deben leerse junto a él.
 

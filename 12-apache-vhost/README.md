@@ -19,7 +19,7 @@ En una VM propia con Apache instalado, crear el DocumentRoot y el sitio, revisar
 La sección de backup del PDF es una propuesta: no prueba cron, cumplimiento de la regla 3-2-1 ni una restauración. Para completar la ampliación, guardar una copia fuera del servidor y restaurar en una VM desechable, midiendo tiempo y verificando contenido y servicio.
 
 
-## Evidencia del informe original
+## Evidencia del laboratorio
 
 ![Página 6: VirtualHost original con DocumentRoot y logs separados.](assets/pagina-06-1.png)
 
@@ -31,7 +31,7 @@ Página 9: sitio propio cargando en el dominio local.
 
 ## Informe y trazabilidad
 
-[Leer informe original](informe-practica12.pdf) · [Notas de revisión técnica](../docs/REVISION-TECNICA.md) · [Portafolio](../README.md)
+[Leer informe revisado](informe-practica12.pdf) · [Notas de revisión técnica](../docs/REVISION-TECNICA.md) · [Portafolio](../README.md)
 
 Las imágenes son extracciones de las páginas indicadas en su nombre, sin recrear resultados. El PDF histórico conserva su redacción original; las precisiones de este README deben leerse junto a él.
 

@@ -29,7 +29,7 @@ Instancia local de OWASP Juice Shop en Docker, accesible en `localhost:3000`, co
 Correlacionar autenticaciones con logs de aplicación, cambios de identidad y solicitudes anómalas. Un access log habitual no registra el cuerpo POST del login: la ausencia del payload en ese log no descarta SQL injection. Evitar registrar contraseñas o tokens para añadir visibilidad.
 
 
-## Evidencia del informe original
+## Evidencia del laboratorio
 
 ![Página 5: enumeración de rutas, con exclusión del fallback SPA.](assets/pagina-05-1.png)
 
@@ -45,7 +45,7 @@ Página 19: sesión administrativa documentada después del bypass.
 
 ## Informe y trazabilidad
 
-[Leer informe original](informe-practica11.pdf) · [Notas de revisión técnica](../docs/REVISION-TECNICA.md) · [Portafolio](../README.md)
+[Leer informe revisado](informe-practica11.pdf) · [Notas de revisión técnica](../docs/REVISION-TECNICA.md) · [Portafolio](../README.md)
 
 Las imágenes son extracciones de las páginas indicadas en su nombre, sin recrear resultados. El PDF histórico conserva su redacción original; las precisiones de este README deben leerse junto a él.
 
