@@ -1,6 +1,6 @@
 # Investigating administrative accounts on Windows
 
-[Portfolio](../../README.en.md) · [Español](README.md) · [PDF in Spanish · 4 pages](informe-cuentas-administrativas-windows.pdf)
+[Portfolio](../../README.en.md) · [Español](README.md) · [PDF in Spanish · 3 pages](informe-cuentas-administrativas-windows.pdf)
 
 ## Observed result
 

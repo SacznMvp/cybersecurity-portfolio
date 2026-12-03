@@ -1,10 +1,10 @@
 # Análisis forense de memoria
 
-[Portafolio](../README.md) · [English](README.en.md) · [Informe PDF · 5 páginas](informe-forense-memoria.pdf)
+[Portafolio](../README.md) · [English](README.en.md) · [Informe PDF · 3 páginas](informe-forense-memoria.pdf)
 
 Con Volatility 3 se identificó Windows 7 SP1 x64 y se examinó el árbol de procesos. El análisis resolvió una de las tres pistas.
 
-El PDF añade extractos de la versión, el listado de archivos, la identificación de formato y las filas del árbol de procesos. Las dos pistas restantes y Autopsy siguen pendientes.
+El PDF incluye la captura de las huellas y la identificación del sistema con Volatility. Las dos pistas restantes y Autopsy siguen pendientes.
 
 ## Preparación e integridad del volcado
 
