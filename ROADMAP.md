@@ -2,7 +2,7 @@
 
 [Volver al portafolio](README.md)
 
-**19 prácticas numeradas** · 13 con informe · 1 guía de entorno · 5 planificadas. El portafolio incluye además un caso complementario de persistencia SSH.
+**19 prácticas numeradas** · 14 con informe · 1 guía de entorno · 4 planificadas. El portafolio incluye además tres casos complementarios.
 
 ## Prácticas 01 a 19
 
@@ -27,10 +27,14 @@ La tabla reúne las 19 prácticas. En [guias/](guias/README.md) están los cinco
 | 15 | [Ataque y defensa de Active Directory](guias/15-ad-ataque-defensa/README.md) | Guía pendiente | Complementa [14 · Active Directory](14-active-directory/README.md). |
 | 16 | [Investigación SOC con Wazuh](16-siem-wazuh/README.md) | Con informe | Alerta de Linux verificada. Ampliación a Windows pendiente. |
 | 17 | [Permisos y privilegios en Linux](17-linux-privesc/README.md) | Con informe | Evidencias de UID y EUID. Remediación pendiente de verificar. |
-| 18 | Forense y respuesta a incidentes con Autopsy y Volatility | Planificada | Avanzado |
+| 18 | [Análisis forense de memoria](18-forense-memoria/README.md) | Con informe | Integridad del volcado y análisis con Volatility documentados. Dos pistas y Autopsy siguen pendientes. |
 | 19 | Detección de intrusiones con Suricata | Planificada | Intermedio-alto |
 
-El [caso de persistencia SSH](casos/ssh-persistencia-linux/README.md) complementa la práctica 17. Hay evidencia de acceso por clave y queda por verificar la revocación.
+## Casos complementarios
+
+- [Persistencia SSH en Linux](casos/ssh-persistencia-linux/README.md). Amplía la práctica 17. La revocación sigue pendiente.
+- [Persistencia por cuentas en Windows](casos/persistencia-cuentas-windows/README.md). Amplía la práctica 09 con evidencia de pertenencia a un grupo local.
+- [Resumen de auditoría de laboratorio](casos/auditoria-laboratorio/README.md). Consolida hallazgos de Linux y Windows y sus verificaciones pendientes.
 
 ## Próximas verificaciones SOC / Blue Team
 
