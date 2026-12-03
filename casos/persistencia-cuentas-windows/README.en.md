@@ -1,7 +1,5 @@
 # Investigating administrative accounts on Windows
 
-**Author** · Saúl Cabezas Guevara (SacznMvp)
-
 [Portfolio](../../README.en.md) · [Español](README.md) · [PDF in Spanish](informe-cuentas-administrativas-windows.pdf)
 
 ## Observed result

@@ -1,7 +1,5 @@
 # Persistencia por cuentas en Windows
 
-**Autor** · Saúl Cabezas Guevara (SacznMvp)
-
 [Portafolio](../../README.md) · [English](README.en.md) · [Informe PDF](informe-cuentas-administrativas-windows.pdf)
 
 La entrega muestra una cuenta de prueba activa que figura en el grupo local Administrators de Windows Server 2003.

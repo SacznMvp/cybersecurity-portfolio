@@ -1,6 +1,6 @@
 # Práctica 5 — Firewall con iptables y ufw
 
-**Autor:** Saúl Cabezas Guevara (SacznMvp) · **Nivel:** intermedio · **Estado:** práctica ejecutada y documentada.
+**Nivel:** intermedio · **Estado:** práctica ejecutada y documentada.
 
 [Ruta de aprendizaje](../../ROADMAP.md) · [Todas las guías](../README.md) · [Portafolio](../../README.md) · [Informe PDF (3 páginas)](informe-practica05.pdf)
 

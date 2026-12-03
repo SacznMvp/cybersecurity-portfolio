@@ -1,7 +1,5 @@
 # Análisis forense de memoria
 
-**Autor** · Saúl Cabezas Guevara (SacznMvp)
-
 [Portafolio](../README.md) · [English](README.en.md) · [Informe PDF](informe-forense-memoria.pdf)
 
 Con Volatility 3 se identificó Windows 7 SP1 x64 y se examinó el árbol de procesos. El análisis resolvió una de las tres pistas.

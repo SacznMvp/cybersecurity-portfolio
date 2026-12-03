@@ -1,7 +1,5 @@
 # Resumen de auditoría de laboratorio
 
-**Autor** · Saúl Cabezas Guevara (SacznMvp)
-
 [Portafolio](../../README.md) · [English](README.en.md) · [Informe PDF](informe-auditoria-laboratorio.pdf)
 
 La auditoría reúne hallazgos ya documentados y propone un orden de remediación y verificación para dos máquinas de laboratorio.

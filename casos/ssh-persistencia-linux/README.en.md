@@ -1,6 +1,6 @@
 # Investigating SSH persistence on Linux
 
-**Author:** Saúl Cabezas Guevara (SacznMvp) · **Status:** lab documented; remediation and retest pending.
+**Status:** lab documented; remediation and retest pending.
 
 [Portfolio](../../README.en.md) · [Español](README.md) · [PDF report in Spanish · 4 pages](informe-persistencia-ssh-linux.pdf)
 

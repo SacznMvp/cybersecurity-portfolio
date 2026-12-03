@@ -1,7 +1,5 @@
 # Windows memory forensics
 
-**Author** · Saúl Cabezas Guevara (SacznMvp)
-
 [Portfolio](../README.en.md) · [Español](README.md) · [PDF in Spanish](informe-forense-memoria.pdf)
 
 ## Observed result

@@ -1,6 +1,6 @@
 # Práctica 3 — Fundamentos de Redes y Análisis de Paquetes
 
-**Autor:** Saúl Cabezas Guevara (SacznMvp) · **Nivel:** básico · **Estado:** práctica ejecutada y documentada.
+**Nivel:** básico · **Estado:** práctica ejecutada y documentada.
 
 [Ruta de aprendizaje](../../ROADMAP.md) · [Todas las guías](../README.md) · [Portafolio](../../README.md) · [Informe PDF (3 páginas)](informe-practica03.pdf)
 

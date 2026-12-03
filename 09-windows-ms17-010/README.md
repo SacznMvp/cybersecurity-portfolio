@@ -1,6 +1,6 @@
 # Evaluación de MS17-010 en Windows
 
-**Autor:** Saúl Cabezas Guevara (SacznMvp) · **Estado:** prueba documentada; remediación y retest pendientes.
+**Estado:** prueba documentada; remediación y retest pendientes.
 
 [Portafolio](../README.md) · [English](README.en.md) · [Informe PDF · 4 páginas](informe-windows-ms17-010.pdf)
 

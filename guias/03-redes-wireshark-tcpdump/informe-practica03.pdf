@@ -3,7 +3,7 @@
 % Written by MuPDF 1.28.6
 
 1 0 obj
-<</F1 2 0 R/F2 3 0 R/F3 4 0 R/F4 5 0 R/F5 8 0 R/helv 20 0 R/hebo 30 0 R>>
+<</F1 2 0 R/F2 3 0 R/F3 4 0 R/F4 5 0 R/F5 8 0 R/helv 19 0 R/hebo 26 0 R>>
 endobj
 
 2 0 obj
@@ -23,7 +23,7 @@ endobj
 endobj
 
 6 0 obj
-<</Type/Page/Contents[21 0 R 18 0 R 22 0 R 23 0 R]/MediaBox[0 0 612 792]/Parent 17 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]>>/Rotate 0/Trans<<>>>>
+<</Type/Page/Contents 30 0 R/MediaBox[0 0 612 792]/Parent 17 0 R/Resources<</Font<</F1 2 0 R/F2 3 0 R/F3 4 0 R/F4 5 0 R/helv 19 0 R>>>>/Rotate 0/Trans<<>>/Annots[]>>
 endobj
 
 7 0 obj
@@ -52,7 +52,7 @@ endstream
 endobj
 
 11 0 obj
-<</Type/Page/Contents[24 0 R 25 0 R 26 0 R]/MediaBox[0 0 612 792]/Parent 17 0 R/Resources<</Font<</F1 2 0 R/F2 3 0 R/F5 8 0 R/F3 4 0 R/helv 20 0 R>>/XObject<</Im1 7 0 R/Im2 9 0 R/Im3 10 0 R>>>>/Rotate 0/Trans<<>>/Annots[]>>
+<</Type/Page/Contents[20 0 R 21 0 R 22 0 R]/MediaBox[0 0 612 792]/Parent 17 0 R/Resources<</Font<</F1 2 0 R/F2 3 0 R/F5 8 0 R/F3 4 0 R/helv 19 0 R>>/XObject<</Im1 7 0 R/Im2 9 0 R/Im3 10 0 R>>>>/Rotate 0/Trans<<>>/Annots[]>>
 endobj
 
 12 0 obj
@@ -70,7 +70,7 @@ endstream
 endobj
 
 14 0 obj
-<</Type/Page/Contents[27 0 R 19 0 R 28 0 R 29 0 R 31 0 R 32 0 R 33 0 R]/MediaBox[0 0 612 792]/Parent 17 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]/XObject<</FormXob.15e75e44da044ddffd62d15be3a4deac 12 0 R/FormXob.2a9f34d09ac55f74c3701756a22b8583 13 0 R>>>>/Rotate 0/Trans<<>>>>
+<</Type/Page/Contents[23 0 R 18 0 R 24 0 R 25 0 R 27 0 R 28 0 R 29 0 R]/MediaBox[0 0 612 792]/Parent 17 0 R/Resources<</Font 1 0 R/ProcSet[/PDF/Text/ImageB/ImageC/ImageI]/XObject<</FormXob.15e75e44da044ddffd62d15be3a4deac 12 0 R/FormXob.2a9f34d09ac55f74c3701756a22b8583 13 0 R>>>>/Rotate 0/Trans<<>>>>
 endobj
 
 15 0 obj
@@ -78,7 +78,7 @@ endobj
 endobj
 
 16 0 obj
-<</Author(Sa\372l Cabezas Guevara | SACZN Cybersecurity)/CreationDate(D:20261202054638+00'00')/Creator(\(unspecified\))/Keywords null/ModDate(D:20261202054638+00'00')/Producer(ReportLab PDF Library - \(opensource\))/Subject(\(unspecified\))/Title(Pr\341ctica 3 - Fundamentos de Redes y An\341lisis de Paquetes)/Trapped null>>
+<</Author(SACZN Cybersecurity)/CreationDate(D:20261202054638+00'00')/Creator(\(unspecified\))/Keywords null/ModDate(D:20261202054638+00'00')/Producer(ReportLab PDF Library - \(opensource\))/Subject(\(unspecified\))/Title(Pr\341ctica 3 - Fundamentos de Redes y An\341lisis de Paquetes)/Trapped null>>
 endobj
 
 17 0 obj
@@ -86,47 +86,17 @@ endobj
 endobj
 
 18 0 obj
-<</Filter[/ASCII85Decode/FlateDecode]/Length 702>>
-stream
-Gb!$C?#Q2d'Sc)P($BV,3Z!8IQPiN/:2*$.mq.GV;/d:3!\&juq=cZeU!P]d[,"D(,iRB>chmPr(i49PjrWmj5"W8S@DE$,(,/)aj;b&FHEqKK;RhMi6@_-30cLKVc+88&0'p=OA0K)XS&"g"phlLK\4<27pMG8hBi"'W*^Q#'f9BhTn#jEC.-;0K<Z>d`?f(PkfF["l^Ut$<e(a+R0&^P+LL@ZUPM'u*Z\8"is0d._ne'pfpc)I'.(^GIPE)5\"+%SY[^ZE'd[;m&+b8/gl;!mc?d.]\6C;.54JU]oY%o"b%c\C,f+pgmIT`),9ebpb\IKen(\PNWed^J?p+gOlG\6c<#.)lg!^tN>W*KeHgd?ZS-\mK&db_D%T\$WCW#XuZD6G(@Ml^pGD0FT%f\n34=d?tb?=d]N+]bgFZ-mTE8[b<$Vhn0;a$KK"WD`!DXW9$7T(+IcM0KD&c.:L][gi6T#Y3Yc[);UT6Wk-I7!SuJFGR!r_/Q9U$aWt(_B0,\+'cTo.0EBa6toca(M9'm7*2kCj4n=LZ=^hRdP?KV`OZjEC3;GDm!m>5Fnd$ldbBagfSs0fLj)H_F0<>D5,^fKW%*u$pmfspaKna:rt#><DMQfqaT^[AIu$k3hn5EKK?CPr6/QHXr)CY3^5p^\Uq851&!Jt+g0C"M+,WZRKQTV5A%Bdh?IYoD-OQs4O)n)4~>
-endstream
-endobj
-
-19 0 obj
 <</Filter[/ASCII85Decode/FlateDecode]/Length 1545>>
 stream
 GatU2gN)%,&:O:Sm%]_8B`\E^BcfBm'=Gr,S;WW":.HrK\WYp7JAR4SpZoEk8XW0rHc@(c6jgEZ4aZlR(khNir\q"\hCRW5c@Bn:DLdR/_"&,p/^M/%%5XuQaF\XR%jI-i*"F(`eu`Q%d4l0+Qubfo%%,+LB*GV;odUS*Dfr3*JedH'bWAb%$;G:T-kO+#JIUDPCZAH]]$Z!%PPWj=Mp2W3hSA]Yo3l*$,V0M#9Fm+7?=3VY"W-oKX;fBq>.=6im:P?$]eBa-83nCg8\,un@551-ZS:;?&l0t;=:?oE8%72K7$HXq'6ZT,&^*#hP2+83RMBNLn3k9F;3D)\8j4N]m!N^:l7]aZR)DCe&;:JUVq>gCQkrH!0iF`2Q,?g!V@JQ]K/"Mr`[4!)^g2C>$8Q!?MeHL$!+RXhkAps/bOPj4U_m]b^$TP<,4O!Oc_GL#%,R7Gl)(c5lCE'3g\#9-"mXgiSm62K<S1Y%\#)Th$VPEgY/JmI!'us]ea!j#&]nAiSFj<4%@/<(?j"E:N&,LC30BBq+q^":^e]QuJT*g9^`lR$kn'5=!%t?e]!>?*p1eT/dUT.c.YI4McK(4f#bs4;=((ipD"U6XMCRq3$iS+3]0OHfY''5W`2A"B#Lo\EO.2bp_H,B($bKE'n9(^O6FBdsX)Zl3g9R/mcY'G2LTPHt]6-A0pHttt<+!#@`b*h21L3+4)`h&59S>^S$%Lt'Id=+:2p+C\9qT`-'bDP02p*sb$%FRoTD\'HEY1En?BX[&4'"*l9EPl<njpmL&M]3=pnsS>.bd@c#W%`=\Of11,pB$hMXts?e*(nuLeLLD*NL'tA<<XmHtLdI,=SqOg\iBB0&m$K$Io+pB^r7%FI1/&L[$j@k9S1o:*suZYO[bU>[m+M>2TTZUMl!3MZ,4l?GJS6.>\7%<7T+?V[T:VRei6@BH94V)rl&QKFB<VN51"hbHnHU`l>q`mi:4DXO2tP"mjR-DODhn+(-#^p=<ktp2SnrIB.D%MW2^I%"jIN>Bir,7ih(J$PK1(cR1.R]`C$sBe\I\n@g8Il.T''qEQUCgK?mCqYK=E'sVP63S)>1gHeO,h/tV*:LT__!I1c"?O\EYW4TNFjZqof2AQMM)^LOA7u[[K7239+X@DAW>BdY*`E>Vtg]jIW"K62YSr^\/jQ#Jci@G9Qf\DfAQBTn-_qK^IDX^htU:F>)i1jsK'.iFKMlZSIZRLYEou]T1QR22+ms5b3jDI&$%lB!r_f\Tg.-d]>W6PeQ]i4[%<<\K0Gkd#jI)PUeoY!86fDG-Z)7fWmXO50l.D<5!POUC#6fGl&A4]#]e%U&HM][+3j&e-uERA]JcXHG.'@I[C&(5ZD?5uM`e+[&BatZhA(%:g.G%Fn>g@1O`40>Wa4hIl!s!;o\KN$Xnfn5!\iDQ05c4*]&2VjfS8Zi[ag7YLr]^2/qp=CK>\m2Z>ei'><P^4]R`-6O6lPjpZqh-nM`ica32bA^_FS!1HNWHmTW`#h+;CakBW8*=i>BbX;]P1QNI*o?(P;&*#+"./&rrN+Y&nh~>
 endstream
 endobj
 
-20 0 obj
+19 0 obj
 <</Type/Font/Subtype/Type1/BaseFont/Helvetica/Encoding/WinAnsiEncoding>>
 endobj
 
-21 0 obj
-<</Length 10/Filter/FlateDecode>>
-stream
-xœ+ä  î |
-endstream
-endobj
-
-22 0 obj
-<</Length 11/Filter/FlateDecode>>
-stream
-xœã
-ä  Í f
-endstream
-endobj
-
-23 0 obj
-<</Length 158/Filter/FlateDecode>>
-stream
-xÚ•½
-1Ç÷>E 6I“Ü8"¸)İÄá8ZÎAŸßØE%äã—„üa[BrC É‘˜s$r‡Õ­./À¥AD†Hî<ÀiÿƒÏ+œ×ÂŠmÒ™RöJIÅ&Ecg3qR'RÜ\Êá«èR	Çhl‹æ¹KµÏaË=Ú(©hõÈÚ´zßÉ½ÏıÙwª‰ı•]	Çğf":I
-endstream
-endobj
-
-24 0 obj
+20 0 obj
 <</Length 1335/Filter/FlateDecode>>
 stream
 xœ—[oÛ6Ç¿ÊyŒ‡†áâÈÒVt-â—yQ$ºqçX®ì´Í·ßŸ)'İ`Ø–hêğ\~çâ/ô…˜ÒËÉWÿ‰~™Ÿ¼TÑ|AV2e¥$gÚ[š¿¡SÃÂ*§­·Ê
@@ -143,28 +113,28 @@ kg™*
 endstream
 endobj
 
-25 0 obj
+21 0 obj
 <</Length 67/Filter/FlateDecode>>
 stream
 xœã*ä2³Ğ3632R036Ò3610S017Õ3275µP01Ğ3¶401Q(JåÊà2T Á w£(]Á‰+ °
 endstream
 endobj
 
-26 0 obj
+22 0 obj
 <</Length 252/Filter/FlateDecode>>
 stream
 xÚ•P±NÅ0Üûş‚ÛÉùEBH‰Ô1 ¾–7À ßÏ%í‚˜P•(>Ÿ¯ç›>§ÛyRÉüTpJ3,!Z„ÌruYß¿¥%¯2o’ÔyB’©<İÿ*¿ŞäùºT¬Q°…aÅæ¯–áØÆÏèY.Ñ'2Øá½@yƒ¡Úb9¼sˆµ}š€F×Œ°UY5ª«‘S3gN×ğ(äê˜åÊ‡/'V:—•ßœ8Gîô´÷•|Ç	-°#5/ZóÍËüğ7­Ò’j®øZ#§†èÒáÒ½÷°íë¾;½,Lª9wßr$6§N¥³ïæéqúMïj•
 endstream
 endobj
 
-27 0 obj
+23 0 obj
 <</Length 10/Filter/FlateDecode>>
 stream
 xœ+ä  î |
 endstream
 endobj
 
-28 0 obj
+24 0 obj
 <</Length 11/Filter/FlateDecode>>
 stream
 xœã
@@ -172,18 +142,18 @@ xœã
 endstream
 endobj
 
-29 0 obj
+25 0 obj
 <</Length 64/Filter/FlateDecode>>
 stream
 xœã*ä2³P0´0Õ3¶47T017S046W(JåÊàÒ³PĞ³0SĞ³4VrR&@l®`¨P”®àÄÈ ]©Â
 endstream
 endobj
 
-30 0 obj
+26 0 obj
 <</Type/Font/Subtype/Type1/BaseFont/Helvetica-Bold/Encoding/WinAnsiEncoding>>
 endobj
 
-31 0 obj
+27 0 obj
 <</Length 133/Filter/FlateDecode>>
 stream
 xÚMŒ±
@@ -191,14 +161,14 @@ xÚMŒ±
 endstream
 endobj
 
-32 0 obj
+28 0 obj
 <</Length 315/Filter/FlateDecode>>
 stream
 xÚ•R½JÆ@ìó÷ñ~ö'b!ˆ`§¤«äN-´ğùİKŠAp;7»;;›ésº]§"–²ÖYYcëG¸zkïßÇæ”ñJ˜sO÷á×kx¾¦M’–E¤Š¢B±éÒ€³.J†JQ’î\_à;òn7à;r“2pr°5E¾Õr–ñw–Ë=Lƒß6ïÄ¢7é»ÈeÕ»²©:XU‹g€×vË6tÄ¦ñæe}¸ğH–9ÿµH\a¼µ¢‡T0<Aò®ÑìqkÊÁ6sÇànµÕ9ªG&*ó6ÆõîÑM­r*ˆ´0á‰^ÅÍl§3¸Å},Äkn\~YÂ:KYô¿–tÛª	G³znvlúƒµ?!ï¶/Äñ4ÀF"¢Æ%7—t·NÓé¢V
 endstream
 endobj
 
-33 0 obj
+29 0 obj
 <</Length 237/Filter/FlateDecode>>
 stream
 xÚ•P1N1ì÷~Á;Éx#!
@@ -207,8 +177,18 @@ tŠ’8=™é}ºì“JâRYT,ëìÕUú›œ½Œ×OiÒW™Õ¸!³™Ü]Ÿ<?åş¼¸W¨Jœ–pÄêÙRM%­‰™‚jÉ‹ÛP ëO6
 endstream
 endobj
 
+30 0 obj
+<</Length 582/Filter/FlateDecode>>
+stream
+xœÅTmOÜ0ş+şÊ’ø%„&mÇ^„‚]?mÚ‡Ò¦ãØÑB¹ÛÆ¿ŸÓ;:ÛàÛT¹u\;~l?É5\Ã©Š«)Š÷ÀbY'P_‚AŠÖ?ø_àuùâ­g¡l!zƒè@(`Ÿsİó–-ûÚ2Q$Ì–³à­j-5l©&¦F%éÿVí¤z£¨e¯6G¢µÆê_Öxİ©¢ô²¼€7å<Ë=ø~ã/øÎ;–¨À-…@ØÁ‡wê¨rÎ8ø®ñŞÁ%PŒ,yµ„ù¸±ÍåŞWÿÜ5ŠO¦İöÍƒ—Ü7ÇÑ†hlÜãv!>(öQÎ¦œÀíhh5.ğ]­-	‰“FT$m@oÕÂÚb¯6Õ²%Dˆ“”œÔf™ü¬¸ »ªçèıÆg²	•M†3hÏFs `^ÀÎ¬ºZ­‡
+ê¾ƒU}Õ¬/¯ IK8¯ºææ¼úš œìÁû²<ÔA½¬†~Ê£9Ô‹v¨šnaİñ7ëåª‚ƒãùîS,¢ÿÃ"ü×‰nÛã
+1>S{æ¯fav{–†›T¯‡Åêv÷ß#Ág„ Ø¤d1\„)å¾ƒÒA‹l‚İœk¥’I…J=ÇYÉ¥ñAòÛ·Ù"˜	µ!ß&nò‰’éè•xëUÀöpÁ†ÜN/z(rl&aˆŠ¢V~¿òÛ8ãU°È¥Ü_êÌ´²ó´ü¶½¼<’±]4
+=×÷iç¨:ë‡jÕ‹~dTß­R—š~€£E·ş±û¹<œ2ş{6ƒ
+endstream
+endobj
+
 xref
-0 34
+0 31
 0000000000 65535 f 
 0000000042 00000 n 
 0000000132 00000 n 
@@ -216,36 +196,33 @@ xref
 0000000331 00000 n 
 0000000436 00000 n 
 0000000531 00000 n 
-0000000720 00000 n 
-0000020297 00000 n 
-0000020406 00000 n 
-0000049857 00000 n 
-0000071122 00000 n 
-0000071363 00000 n 
-0000091246 00000 n 
-0000111016 00000 n 
-0000111335 00000 n 
-0000111400 00000 n 
-0000111743 00000 n 
-0000111810 00000 n 
-0000112598 00000 n 
-0000114230 00000 n 
-0000114320 00000 n 
-0000114399 00000 n 
-0000114479 00000 n 
-0000114707 00000 n 
-0000116113 00000 n 
-0000116249 00000 n 
-0000116571 00000 n 
-0000116650 00000 n 
-0000116730 00000 n 
-0000116863 00000 n 
-0000116958 00000 n 
-0000117161 00000 n 
-0000117546 00000 n 
+0000000713 00000 n 
+0000020290 00000 n 
+0000020399 00000 n 
+0000049850 00000 n 
+0000071115 00000 n 
+0000071356 00000 n 
+0000091239 00000 n 
+0000111009 00000 n 
+0000111328 00000 n 
+0000111393 00000 n 
+0000111710 00000 n 
+0000111777 00000 n 
+0000113409 00000 n 
+0000113499 00000 n 
+0000114905 00000 n 
+0000115041 00000 n 
+0000115363 00000 n 
+0000115442 00000 n 
+0000115522 00000 n 
+0000115655 00000 n 
+0000115750 00000 n 
+0000115953 00000 n 
+0000116338 00000 n 
+0000116645 00000 n 
 
 trailer
-<</Size 34/Info 16 0 R/Root 15 0 R/ID[<81B46997222A2BB782FD2B54E3B585A8><1DB90B00460DF4C4DC23380BBD09225C>]>>
+<</Size 31/Info 16 0 R/Root 15 0 R/ID[<81B46997222A2BB782FD2B54E3B585A8><C7B88218A300C430C5774BF1CA3D7FBE>]>>
 startxref
-117853
+117297
 %%EOF

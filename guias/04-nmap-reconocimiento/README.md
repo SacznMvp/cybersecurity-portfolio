@@ -1,6 +1,6 @@
 # Práctica 4 — Reconocimiento de Red con Nmap
 
-**Autor:** Saúl Cabezas Guevara (SacznMvp) · **Nivel:** intermedio · **Estado:** práctica ejecutada y documentada.
+**Nivel:** intermedio · **Estado:** práctica ejecutada y documentada.
 
 [Ruta de aprendizaje](../../ROADMAP.md) · [Todas las guías](../README.md) · [Portafolio](../../README.md) · [Informe PDF (3 páginas)](informe-practica04.pdf)
 

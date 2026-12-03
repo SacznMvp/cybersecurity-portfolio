@@ -1,7 +1,5 @@
 # Lab security assessment summary
 
-**Author** · Saúl Cabezas Guevara (SacznMvp)
-
 [Portfolio](../../README.en.md) · [Español](README.md) · [PDF in Spanish](informe-auditoria-laboratorio.pdf)
 
 ## Observed result

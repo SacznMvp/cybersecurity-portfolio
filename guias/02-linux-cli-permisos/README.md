@@ -1,6 +1,6 @@
 # Práctica 2 — Línea de Comandos de Linux y Permisos
 
-**Autor:** Saúl Cabezas Guevara (SacznMvp) · **Nivel:** básico · **Estado:** práctica ejecutada y documentada.
+**Nivel:** básico · **Estado:** práctica ejecutada y documentada.
 
 [Ruta de aprendizaje](../../ROADMAP.md) · [Todas las guías](../README.md) · [Portafolio](../../README.md) · [Informe PDF (3 páginas)](informe-practica02.pdf)
 
