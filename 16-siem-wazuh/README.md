@@ -18,6 +18,8 @@ En una VM de laboratorio importada desde la imagen oficial Wazuh 4.14.11, se hab
 
 **Alcance:** esta prueba usa el agente local del manager. La recogida desde Windows, la comparación con el evento 4625 y la investigación desde el dashboard quedan como ampliación.
 
+El [caso de Active Directory](../guias/15-ad-ataque-defensa/README.md) aporta un evento 4769 del controlador que todavía queda por recoger y correlacionar en Wazuh.
+
 ## Ampliación pendiente · Autenticación de Windows
 
 ### Objetivo

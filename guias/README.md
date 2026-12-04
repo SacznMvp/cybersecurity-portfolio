@@ -9,4 +9,4 @@
 | [04 · Reconocimiento con Nmap](04-nmap-reconocimiento/README.md) | Con informe |
 | [05 · Firewall con iptables y UFW](05-firewall-iptables-ufw/README.md) | Con informe |
 | [07 · Criptografía con OpenSSL y GPG](07-criptografia-openssl-gpg/README.md) | Con informe |
-| [15 · Active Directory](15-ad-ataque-defensa/README.md) | Guía pendiente |
+| [15 · Detección de solicitudes Kerberos](15-ad-ataque-defensa/README.md) | Con informe |

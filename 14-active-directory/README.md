@@ -33,7 +33,7 @@ Que los clientes se hayan unido en esta configuración no demuestra compatibilid
 
 1. [Aplicar y comprobar una GPO en una OU de prueba](GPO-VALIDACION.md).
 2. [Recoger y analizar eventos con Wazuh](../16-siem-wazuh/README.md).
-3. Continuar con [ataque y defensa](../guias/15-ad-ataque-defensa/README.md) cuando exista telemetría verificable.
+3. Consultar la [práctica 15 de detección Kerberos](../guias/15-ad-ataque-defensa/README.md) para revisar la evidencia del controlador.
 
 
 ## Evidencia del informe original
@@ -54,4 +54,4 @@ Las imágenes son extracciones de las páginas indicadas en su nombre, sin recre
 
 ## Auditoría de identidades
 
-La ampliación de la práctica 15 queda integrada en este caso. La [guía de auditoría](../guias/15-ad-ataque-defensa/README.md) y el [plan de GPO](GPO-VALIDACION.md) acompañan el informe del dominio. La siguiente evidencia es un evento de autenticación recogido en un cliente de prueba y una comprobación de que la política aplicada coincide con la esperada.
+La [práctica 15](../guias/15-ad-ataque-defensa/README.md) documenta la detección local de una solicitud Kerberos. El [plan de GPO](GPO-VALIDACION.md) describe las comprobaciones pendientes. La siguiente evidencia es un evento de autenticación recogido en un cliente de prueba y una comprobación de que la política aplicada coincide con la esperada.
